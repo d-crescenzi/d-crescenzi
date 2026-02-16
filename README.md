@@ -10,7 +10,7 @@
 
 ## Most used Languages
 <br/>
-<img src="https://skillicons.dev/icons?i=java,kotlin,dart,flutter,swift,cpp,c,spring" /><br>
+<img src="https://skillicons.dev/icons?i=java,kotlin,dart,flutter,swift,cpp,c,rust,spring" /><br>
 
 
 
