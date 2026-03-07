@@ -1,4 +1,4 @@
-<h2 align="center">Hi, I'm Crescenzi Daniele 👋</h2>
+<h1 align="center">Hi, I'm Crescenzi Daniele 👋</h1>
 
 <p align="center">
   <strong style="font-size: 28px;">Android Developer across the broader device ecosystem</strong>
