@@ -20,7 +20,7 @@
 Creator of [Remocat](https://play.google.com/store/apps/details?id=com.crescenzi.remocat), a remote control (coming soon) and security app for Android devices.
 
 **Jintonic ⚙️**  
-Creator of [Jintonic](https://github.com/daniele-NA/jintonic), an Android AOP library to simplify cross-cutting concerns and reduce boilerplate in Android projects.
+Creator of [Jintonic](https://github.com/d-crescenzi/jintonic), an Android AOP library to simplify cross-cutting concerns and reduce boilerplate in Android projects.
 
 <br/>
 
