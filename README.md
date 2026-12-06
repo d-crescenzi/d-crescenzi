@@ -9,7 +9,6 @@
 - **Android TV**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;📺
 - **Wear OS**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⌚
 - **Android Mobile**&nbsp;&nbsp;&nbsp;&nbsp;📱
-- **Tizen OS**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;📡
 - **Native Android Development (Kotlin / C / C++)**&nbsp;&nbsp;&nbsp;⚙️
 
 <br/>
