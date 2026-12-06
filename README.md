@@ -1,4 +1,4 @@
-<h1>Android Developer across the broader device ecosystem 👋</h1>
+<h1>Android Developer</h1>
 
 <br/>
 
