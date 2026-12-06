@@ -1,27 +1,20 @@
-<h1 align="center">Hi, I'm Crescenzi Daniele 👋</h1>
+<h1>Hi, I'm Crescenzi Daniele 👋</h1>
 
-<p align="center">
+<p>
   <strong style="font-size: 28px;">Android Developer across the broader device ecosystem</strong>
 </p>
 
 <br/>
 
-- **Android TV**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;📺
-- **Wear OS**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⌚
-- **Android Mobile**&nbsp;&nbsp;&nbsp;&nbsp;📱
-- **Native Android Development (Kotlin / C / C++)**&nbsp;&nbsp;&nbsp;⚙️
+
+- *Android Mobile (creator of [Remocat](https://play.google.com/store/apps/details?id=com.crescenzi.remocat))*&nbsp;&nbsp;&nbsp;&nbsp;
+- *Android TV*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+- *Wear OS*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+- *Native Android Development (Kotlin / C / C++) (creator of [Jintonic](https://github.com/d-crescenzi/jintonic))*&nbsp;&nbsp;&nbsp;
+
 
 <br/>
-
-
-Creator of [Remocat](https://play.google.com/store/apps/details?id=com.crescenzi.remocat), security app for Android devices.
-
-Creator of [Jintonic](https://github.com/d-crescenzi/jintonic), Android AOP library to simplify cross-cutting concerns and reduce boilerplate in Android projects.
-
 <br/>
-
 <p align="center">
 <img src="https://skillicons.dev/icons?i=rust,kotlin,java,cpp,c" />
 </p>
-
----
