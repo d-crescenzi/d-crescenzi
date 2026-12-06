@@ -1,8 +1,4 @@
-<h1>Hi, I'm Crescenzi Daniele 👋</h1>
-
-<p>
-  <strong style="font-size: 28px;">Android Developer across the broader device ecosystem</strong>
-</p>
+<h1>Android Developer across the broader device ecosystem 👋</h1>
 
 <br/>
 
