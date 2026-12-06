@@ -24,7 +24,7 @@ Creator of [Jintonic](https://github.com/d-crescenzi/jintonic), an Android AOP l
 <br/>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=rust,kotlin,java,dart,flutter,cpp,c" />
+<img src="https://skillicons.dev/icons?i=rust,kotlin,java,cpp,c" />
 </p>
 
 ---
